@@ -1,26 +1,17 @@
-# Hi, I am Alex
+# Product Analyst
 
-Full-stack developer focused on building practical tools — data pipelines, analytics dashboards, automation bots, and computer vision utilities.
+Product Analyst with 6+ years of experience in FinTech, SaaS, and retail. I turn product insights into measurable business outcomes — building analytics from scratch, connecting retention, LTV, and conversion data with CAC, ARPPU, and ROI to drive real growth.
 
-## Featured Projects
+I have a strong command of business economics: P&L, unit economics, customer metrics, and operational efficiency.
 
-| Project | Stack | Description |
-|---------|-------|-------------|
-| [market-analytics](https://github.com/QAway-to/market-analytics) | Next.js · TypeScript · Recharts | Crypto dashboard — candlestick charts, RSI/MACD, portfolio tracker, watchlist |
-| [mvp-qr-recognition](https://github.com/QAway-to/mvp-qr-recognition) | Rust · WebAssembly · Next.js | QR recognition in tough conditions (blur, low-light, occlusion) compiled to WASM |
-| [mvp-nlp-data-analytics](https://github.com/QAway-to/mvp-nlp-data-analytics) | Nuxt 3 · Vue · TypeScript | CRM + NLP analytics — Kanban pipeline, natural-language dataset queries |
-| [mvp-freelance-project-search](https://github.com/QAway-to/mvp-freelance-project-search) | Python · Selenium · Next.js | Automated freelance project search and scoring with live deployment |
-| [vercel-rsi-bot_mvp](https://github.com/QAway-to/vercel-rsi-bot_mvp) | Python · FastAPI · SQLite | Demo RSI trading bot — auth, idempotency, Telegram alerts, Vercel deploy |
-| [agency-e2e-monitor](https://github.com/QAway-to/agency-e2e-monitor) | TypeScript · Playwright | End-to-end monitoring suite for agency workflows |
+Beyond analysis, I actively apply AI and LLM tools in practice — prompting, orchestration, low-code automation — to identify use cases and bring solutions to a working state independently, without pulling in engineering resources. I pick up new tools quickly and focus on impact rather than exploration.
 
-## Stack
+I'm comfortable working directly with business stakeholders, aligning priorities around business value, and driving process changes through to implementation.
 
-**Frontend** — Next.js, Nuxt 3, React, Vue, TypeScript, Tailwind CSS, Recharts  
-**Backend** — FastAPI, Node.js, Python, REST APIs  
-**Systems** — Rust, WebAssembly  
-**Data** — Selenium, web scraping, ETL pipelines, SQLite  
-**DevOps** — Vercel, Render, Docker, Playwright E2E
+## Skills
 
----
+Product metrics · PostHog · Python · CustDev · Agile / Scrum · Web Analytics · UX/UI · A/B Testing · SQL · MathStat · UML · BPMN · LLM / AI tools · Automation
 
-> Most repositories here are production-ready MVPs built solo — from idea to deployment.
+## Tech
+
+Python · Flask · FastAPI · Selenium
